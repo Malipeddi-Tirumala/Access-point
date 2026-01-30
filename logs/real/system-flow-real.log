@@ -1,0 +1,23 @@
+2026-01-23T13:13:47+0000 raspberrypi hostapd[713]: wlan0: STA 1e:44:9b:3e:8b:1b IEEE 802.11: disassociated
+2026-01-23T13:13:47+0000 raspberrypi hostapd[713]: wlan0: STA 1e:44:9b:3e:8b:1b IEEE 802.11: disassociated
+2026-01-23T13:13:47+0000 raspberrypi hostapd[713]: wlan0: STA 1e:44:9b:3e:8b:1b IEEE 802.11: disassociated
+2026-01-23T13:14:03+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 IEEE 802.11: disassociated
+2026-01-23T13:14:03+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 IEEE 802.11: disassociated
+2026-01-23T13:14:03+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 IEEE 802.11: disassociated
+2026-01-23T13:14:03+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 IEEE 802.11: disassociated
+2026-01-23T13:14:09+0000 raspberrypi sudo[2771]: pam_unix(sudo:session): session closed for user root
+2026-01-23T13:15:19+0000 raspberrypi sudo[2781]:   dinesh : TTY=pts/0 ; PWD=/home/dinesh/raspberrypi-wifi-access-point ; USER=root ; COMMAND=/usr/bin/journalctl -f --output=short-iso
+2026-01-23T13:15:19+0000 raspberrypi sudo[2781]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-23T13:15:28+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 IEEE 802.11: associated
+2026-01-23T13:15:28+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 RADIUS: starting accounting session 12AC8252784A3FD4
+2026-01-23T13:15:28+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 WPA: pairwise key handshake completed (RSN)
+2026-01-23T13:15:29+0000 raspberrypi dnsmasq-dhcp[724]: DHCPREQUEST(wlan0) 192.168.4.74 a2:b7:38:fe:ff:25
+2026-01-23T13:15:29+0000 raspberrypi dnsmasq-dhcp[724]: DHCPACK(wlan0) 192.168.4.74 a2:b7:38:fe:ff:25 moto-e13
+2026-01-23T13:15:35+0000 raspberrypi hostapd[713]: wlan0: STA 1e:44:9b:3e:8b:1b IEEE 802.11: associated
+2026-01-23T13:15:35+0000 raspberrypi hostapd[713]: wlan0: STA 1e:44:9b:3e:8b:1b RADIUS: starting accounting session 18982BB8E098273C
+2026-01-23T13:15:35+0000 raspberrypi hostapd[713]: wlan0: STA 1e:44:9b:3e:8b:1b WPA: pairwise key handshake completed (RSN)
+2026-01-23T13:15:35+0000 raspberrypi dnsmasq-dhcp[724]: DHCPREQUEST(wlan0) 192.168.4.95 1e:44:9b:3e:8b:1b
+2026-01-23T13:15:35+0000 raspberrypi dnsmasq-dhcp[724]: DHCPACK(wlan0) 192.168.4.95 1e:44:9b:3e:8b:1b MKM-S-PHONE
+2026-01-23T13:17:01+0000 raspberrypi CRON[2788]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-01-23T13:17:01+0000 raspberrypi CRON[2789]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+2026-01-23T13:17:02+0000 raspberrypi CRON[2788]: pam_unix(cron:session): session closed for user root

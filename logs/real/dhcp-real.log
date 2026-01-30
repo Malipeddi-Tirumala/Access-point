@@ -1,0 +1,44 @@
+2026-01-23T12:51:11+0000 raspberrypi dnsmasq[724]: started, version 2.90 cachesize 150
+2026-01-23T12:51:11+0000 raspberrypi dnsmasq[724]: compile time options: IPv6 GNU-getopt DBus no-UBus i18n IDN2 DHCP DHCPv6 no-Lua TFTP conntrack ipset nftset auth cryptohash DNSSEC loop-detect inotify dumpfile
+2026-01-23T12:51:11+0000 raspberrypi dnsmasq-dhcp[724]: DHCP, IP range 192.168.4.50 -- 192.168.4.150, lease time 12h
+2026-01-23T12:51:11+0000 raspberrypi dnsmasq-dhcp[724]: DHCP, sockets bound exclusively to interface wlan0
+2026-01-23T12:51:11+0000 raspberrypi dnsmasq[724]: reading /etc/resolv.conf
+2026-01-23T12:51:11+0000 raspberrypi dnsmasq[724]: using nameserver 192.168.137.1#53
+2026-01-23T12:51:11+0000 raspberrypi dnsmasq[724]: read /etc/hosts - 7 names
+2026-01-23T12:51:11+0000 raspberrypi systemd[1]: Started dnsmasq.service - dnsmasq - A lightweight DHCP and caching DNS server.
+2026-01-23T12:51:15+0000 raspberrypi dnsmasq[724]: reading /etc/resolv.conf
+2026-01-23T12:51:15+0000 raspberrypi dnsmasq[724]: using nameserver 192.168.137.1#53
+2026-01-23T13:11:25+0000 raspberrypi dnsmasq-dhcp[724]: DHCPDISCOVER(wlan0) 1e:44:9b:3e:8b:1b
+2026-01-23T13:11:25+0000 raspberrypi dnsmasq-dhcp[724]: DHCPOFFER(wlan0) 192.168.4.95 1e:44:9b:3e:8b:1b
+2026-01-23T13:11:25+0000 raspberrypi dnsmasq-dhcp[724]: DHCPDISCOVER(wlan0) 1e:44:9b:3e:8b:1b
+2026-01-23T13:11:25+0000 raspberrypi dnsmasq-dhcp[724]: DHCPOFFER(wlan0) 192.168.4.95 1e:44:9b:3e:8b:1b
+2026-01-23T13:11:25+0000 raspberrypi dnsmasq-dhcp[724]: DHCPDISCOVER(wlan0) 1e:44:9b:3e:8b:1b
+2026-01-23T13:11:25+0000 raspberrypi dnsmasq-dhcp[724]: DHCPOFFER(wlan0) 192.168.4.95 1e:44:9b:3e:8b:1b
+2026-01-23T13:11:25+0000 raspberrypi dnsmasq-dhcp[724]: DHCPREQUEST(wlan0) 192.168.4.95 1e:44:9b:3e:8b:1b
+2026-01-23T13:11:25+0000 raspberrypi dnsmasq-dhcp[724]: DHCPACK(wlan0) 192.168.4.95 1e:44:9b:3e:8b:1b MKM-S-PHONE
+2026-01-23T13:11:30+0000 raspberrypi dnsmasq-dhcp[724]: DHCPDISCOVER(wlan0) a2:b7:38:fe:ff:25
+2026-01-23T13:11:30+0000 raspberrypi dnsmasq-dhcp[724]: DHCPOFFER(wlan0) 192.168.4.74 a2:b7:38:fe:ff:25
+2026-01-23T13:11:30+0000 raspberrypi dnsmasq-dhcp[724]: DHCPDISCOVER(wlan0) a2:b7:38:fe:ff:25
+2026-01-23T13:11:30+0000 raspberrypi dnsmasq-dhcp[724]: DHCPOFFER(wlan0) 192.168.4.74 a2:b7:38:fe:ff:25
+2026-01-23T13:11:30+0000 raspberrypi dnsmasq-dhcp[724]: DHCPREQUEST(wlan0) 192.168.4.74 a2:b7:38:fe:ff:25
+2026-01-23T13:11:30+0000 raspberrypi dnsmasq-dhcp[724]: DHCPACK(wlan0) 192.168.4.74 a2:b7:38:fe:ff:25 moto-e13
+2026-01-23T13:12:27+0000 raspberrypi dnsmasq-dhcp[724]: DHCPDISCOVER(wlan0) aa:d7:6e:bf:18:31
+2026-01-23T13:12:27+0000 raspberrypi dnsmasq-dhcp[724]: DHCPOFFER(wlan0) 192.168.4.72 aa:d7:6e:bf:18:31
+2026-01-23T13:12:27+0000 raspberrypi dnsmasq-dhcp[724]: DHCPDISCOVER(wlan0) aa:d7:6e:bf:18:31
+2026-01-23T13:12:27+0000 raspberrypi dnsmasq-dhcp[724]: DHCPOFFER(wlan0) 192.168.4.72 aa:d7:6e:bf:18:31
+2026-01-23T13:12:27+0000 raspberrypi dnsmasq-dhcp[724]: DHCPREQUEST(wlan0) 192.168.4.72 aa:d7:6e:bf:18:31
+2026-01-23T13:12:27+0000 raspberrypi dnsmasq-dhcp[724]: DHCPACK(wlan0) 192.168.4.72 aa:d7:6e:bf:18:31 motorola-edge-40-neo
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPDISCOVER(wlan0) 0e:8f:7c:eb:f9:e9
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPOFFER(wlan0) 192.168.4.85 0e:8f:7c:eb:f9:e9
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPDISCOVER(wlan0) 0e:8f:7c:eb:f9:e9
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPOFFER(wlan0) 192.168.4.85 0e:8f:7c:eb:f9:e9
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPDISCOVER(wlan0) 0e:8f:7c:eb:f9:e9
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPOFFER(wlan0) 192.168.4.85 0e:8f:7c:eb:f9:e9
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPDISCOVER(wlan0) 0e:8f:7c:eb:f9:e9
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPOFFER(wlan0) 192.168.4.85 0e:8f:7c:eb:f9:e9
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPDISCOVER(wlan0) 0e:8f:7c:eb:f9:e9
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPOFFER(wlan0) 192.168.4.85 0e:8f:7c:eb:f9:e9
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPDISCOVER(wlan0) 0e:8f:7c:eb:f9:e9
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPOFFER(wlan0) 192.168.4.85 0e:8f:7c:eb:f9:e9
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPREQUEST(wlan0) 192.168.4.85 0e:8f:7c:eb:f9:e9
+2026-01-23T13:12:47+0000 raspberrypi dnsmasq-dhcp[724]: DHCPACK(wlan0) 192.168.4.85 0e:8f:7c:eb:f9:e9 Sridevi-s-M13

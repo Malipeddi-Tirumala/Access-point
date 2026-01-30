@@ -1,0 +1,17 @@
+2026-01-23T13:11:21+0000 raspberrypi hostapd[713]: wlan0: STA 1e:44:9b:3e:8b:1b WPA: pairwise key handshake completed (RSN)
+2026-01-23T13:11:27+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 IEEE 802.11: associated
+2026-01-23T13:11:27+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 RADIUS: starting accounting session 2FC38AFA2BE1A8AD
+2026-01-23T13:11:27+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 WPA: pairwise key handshake completed (RSN)
+2026-01-23T13:12:23+0000 raspberrypi hostapd[713]: wlan0: STA aa:d7:6e:bf:18:31 IEEE 802.11: associated
+2026-01-23T13:12:24+0000 raspberrypi hostapd[713]: wlan0: STA aa:d7:6e:bf:18:31 RADIUS: starting accounting session ADAEDD9624BBAEC0
+2026-01-23T13:12:24+0000 raspberrypi hostapd[713]: wlan0: STA aa:d7:6e:bf:18:31 WPA: pairwise key handshake completed (RSN)
+2026-01-23T13:12:43+0000 raspberrypi hostapd[713]: wlan0: STA 0e:8f:7c:eb:f9:e9 IEEE 802.11: associated
+2026-01-23T13:12:43+0000 raspberrypi hostapd[713]: wlan0: STA 0e:8f:7c:eb:f9:e9 RADIUS: starting accounting session 247356F1FFBE717F
+2026-01-23T13:12:43+0000 raspberrypi hostapd[713]: wlan0: STA 0e:8f:7c:eb:f9:e9 WPA: pairwise key handshake completed (RSN)
+2026-01-23T13:13:47+0000 raspberrypi hostapd[713]: wlan0: STA 1e:44:9b:3e:8b:1b IEEE 802.11: disassociated
+2026-01-23T13:13:47+0000 raspberrypi hostapd[713]: wlan0: STA 1e:44:9b:3e:8b:1b IEEE 802.11: disassociated
+2026-01-23T13:13:47+0000 raspberrypi hostapd[713]: wlan0: STA 1e:44:9b:3e:8b:1b IEEE 802.11: disassociated
+2026-01-23T13:14:03+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 IEEE 802.11: disassociated
+2026-01-23T13:14:03+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 IEEE 802.11: disassociated
+2026-01-23T13:14:03+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 IEEE 802.11: disassociated
+2026-01-23T13:14:03+0000 raspberrypi hostapd[713]: wlan0: STA a2:b7:38:fe:ff:25 IEEE 802.11: disassociated
